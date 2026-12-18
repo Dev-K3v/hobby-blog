@@ -19,13 +19,13 @@ Features
 
 🛠️ Built With
 
-• HTML5 – Used to create the structure and content of the website.
-• CSS3 (style.css) – Used to design the website, add colors, arrange the content, and make it responsive.
+- HTML5 – Used to create the structure and content of the website.
+- CSS3 (style.css) – Used to design the website, add colors, arrange the content, and make it responsive.
 
 📱 Screen Versions
 
-• Desktop Version: Uses a wider layout with multiple cards so the content is easier to view on bigger screens.
-• Mobile Version: Uses a simple vertical layout that fits smaller screens like smartphones.
+- Desktop Version: Uses a wider layout with multiple cards so the content is easier to view on bigger screens.
+- Mobile Version: Uses a simple vertical layout that fits smaller screens like smartphones.
 
 📂 Project Structure
 
@@ -43,5 +43,5 @@ How to Run the Project
 
 👤 Author
 
-• Mark Kevin H. Magallanes (Dev-K3v)
+- Mark Kevin H. Magallanes (Dev-K3v)
 - Student
