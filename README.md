@@ -10,12 +10,12 @@ Cycling is one of the activities I enjoy because it helps me relax, clear my min
 
 Features
 
-• Responsive Design: The website can be viewed on both desktop computers and mobile phones.
-• Simple Navigation: It has Home, Recommendations, Routes, and About sections to help visitors find information easily.
-• Cycling Recommendations: Shares some benefits of cycling, such as:
-• A Peaceful Mind Reset Before Class
-• Building Physical Stamina
-• Strengthening Friendships Through Group Rides
+- Responsive Design: The website can be viewed on both desktop computers and mobile phones.
+- Simple Navigation: It has Home, Recommendations, Routes, and About sections to help visitors find information easily.
+- Cycling Recommendations: Shares some benefits of cycling, such as:
+- A Peaceful Mind Reset Before Class
+- Building Physical Stamina
+- Strengthening Friendships Through Group Rides
 
 🛠️ Built With
 
