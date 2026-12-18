@@ -6,7 +6,7 @@ PEDAL FOR FUN is a simple personal blog website about my hobby, which is cycling
 
 Cycling is one of the activities I enjoy because it helps me relax, clear my mind, stay active, and spend time with friends.
 
-Disclaimer: This project was made for educational purposes only.
+⚠️ Disclaimer: This project was made for educational purposes only.
 
 Features
 
@@ -30,6 +30,9 @@ Features
 📂 Project Structure
 
 The project contains HTML files for the website pages and a CSS file for the design and layout.
+
+
+
 
 How to Run the Project
 
