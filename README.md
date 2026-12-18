@@ -41,4 +41,4 @@ How to Run the Project
 👤 Author
 
 • Mark Kevin H. Magallanes (Dev-K3v)
-• Student
+- Student
