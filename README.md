@@ -15,6 +15,7 @@ Features
 - Cycling Recommendations: Shares some benefits of cycling, such as:
 - A Peaceful Mind Reset Before Class
 - Building Physical Stamina
+- Random Places Into Wonderful Views
 - Strengthening Friendships Through Group Rides
 
 🛠️ Built With
